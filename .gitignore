@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded EEG data (MNE keeps it outside the repo, but just in case)
+MNE-data/
+*.edf
+*.fif
+
+# Editors and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
