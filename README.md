@@ -36,11 +36,27 @@ Alpha power (8 to 12 Hz), eyes closed divided by eyes open, for subject 1. A rat
 
 **What this shows:** alpha grows far more at the back of the head (over the brain's visual area) than at the front, as expected. The reference choice changes the size of the numbers a lot, by nearly 2 times, even though the pattern stays the same.
 
-<!--
-Charts: add your saved images to a folder called figures/ and link them here, for example:
-![Spectra at each sensor, eyes open vs closed](figures/spectra.png)
-![Where alpha grows on the head](figures/head_map.png)
--->
+## Charts
+
+All charts below come from running the notebook on subject 1.
+
+**Alpha switching on.** A spectrogram of the Oz sensor at the back of the head. The bright line near 10 Hz appears the moment the eyes close (dashed line).
+
+![Spectrogram of the Oz sensor, eyes open then eyes closed](figures/06_spectrogram_oz.png)
+
+**Where on the head.** How much alpha grows when the eyes close, at every sensor (seen from above, nose at the top). It is strongest at the back.
+
+![Head map of alpha growth](figures/05_head_map.png)
+
+**The spectrum at five sensors, both references.** Eyes open (blue) vs eyes closed (orange). The gold band is alpha (8 to 12 Hz).
+
+![Spectra at Fz, Cz, O1, Oz, O2 for both references](figures/03_spectra_each_sensor.png)
+
+**The waves themselves.** Five seconds from each sensor. With eyes closed, the regular ripple at the back sensors is easy to see.
+
+![Raw waves, eyes open and closed, both references](figures/02_waves_both_references.png)
+
+More charts are in the [figures](figures) folder and in the notebook itself.
 
 ## Methods
 
